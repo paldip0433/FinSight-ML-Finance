@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+xgboost
+statsmodels
+arch
+tensorflow
+shap
+gymnasium
+stable-baselines3
