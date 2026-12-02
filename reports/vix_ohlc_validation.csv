@@ -1,0 +1,5 @@
+column,observations,valid_pairs,matching_values,agreement_pct,status
+VIX_open,4168,4168,4168,100.0,PASS
+VIX_high,4168,4168,4168,100.0,PASS
+VIX_low,4168,4168,4168,100.0,PASS
+VIX_close,4168,4168,4168,100.0,PASS

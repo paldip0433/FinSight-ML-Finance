@@ -1,0 +1,4 @@
+Model,LjungBox_Squared_Residual_PValue_Lag30
+Student-t GARCH,0.7341738905567519
+Student-t EGARCH,0.9973310426342414
+Student-t GJR-GARCH,0.9908724073609034

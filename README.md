@@ -87,15 +87,22 @@ to beat buy and hold in total return.
 
 ## Project structure
 
-- src/: Model functions and saving utilities
-- scripts/: Experiment code by section
-- results/: Selected experimental results
-- figures/: Research plots
-- configs/: Experiment settings
-- reports/: Methods and findings
+| Directory | Contents |
+|---|---|
+| data/raw/ | Original market datasets |
+| data/processed/ | Processed market data and returns |
+| models/ | Trained models, weights, scalers and histories |
+| results/ | Complete experimental results |
+| figures/ | Research plots and visualizations |
+| notebooks/ | Original and portable research notebooks |
+| src/ | Model implementations and research utilities |
+| scripts/ | Original experiment code by section |
+| configs/ | Experiment and environment configurations |
+| reports/ | Research findings and validation reports |
+| _runtime_backup/ | Original runtime artifacts and backups |
 
-The complete notebooks, datasets and trained
-models are maintained separately.
+The repository preserves the complete research project,
+including trained models and experimental outputs.
 
 ## Code and reproducibility
 

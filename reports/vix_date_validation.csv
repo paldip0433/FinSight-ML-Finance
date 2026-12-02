@@ -1,0 +1,2 @@
+dataset,rows,start_date,end_date,invalid_dates,duplicate_dates,weekend_dates,ascending,future_dates
+VIX_History.csv,9246,1990-01-02,2026-08-07,0,0,0,True,0

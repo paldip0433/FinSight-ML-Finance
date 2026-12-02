@@ -1,0 +1,86 @@
+Feature,Data_Type,Missing_Count
+SPY_Return_Lag_1,float64,0
+SPY_Return_Lag_2,float64,0
+SPY_Return_Lag_3,float64,0
+SPY_Return_Lag_5,float64,0
+SPY_Return_Lag_10,float64,0
+SPY_Return_Lag_20,float64,0
+QQQ_Return_Lag_1,float64,0
+QQQ_Return_Lag_2,float64,0
+QQQ_Return_Lag_5,float64,0
+IWM_Return_Lag_1,float64,0
+IWM_Return_Lag_2,float64,0
+IWM_Return_Lag_5,float64,0
+TLT_Return_Lag_1,float64,0
+TLT_Return_Lag_2,float64,0
+TLT_Return_Lag_5,float64,0
+GLD_Return_Lag_1,float64,0
+GLD_Return_Lag_2,float64,0
+GLD_Return_Lag_5,float64,0
+USO_Return_Lag_1,float64,0
+USO_Return_Lag_2,float64,0
+USO_Return_Lag_5,float64,0
+EFA_Return_Lag_1,float64,0
+EFA_Return_Lag_2,float64,0
+EFA_Return_Lag_5,float64,0
+EEM_Return_Lag_1,float64,0
+EEM_Return_Lag_2,float64,0
+EEM_Return_Lag_5,float64,0
+SPY_Rolling_Mean_5D,float64,0
+SPY_Rolling_Mean_10D,float64,0
+SPY_Rolling_Mean_20D,float64,0
+SPY_Rolling_Vol_5D,float64,0
+SPY_Rolling_Vol_10D,float64,0
+SPY_Rolling_Vol_20D,float64,0
+SPY_Momentum_5D,float64,0
+SPY_Momentum_10D,float64,0
+SPY_Momentum_20D,float64,0
+SPY_Momentum_60D,float64,0
+SPY_Momentum_252D,float64,0
+SPY_Distance_MA20,float64,0
+SPY_Distance_MA50,float64,0
+SPY_Distance_MA200,float64,0
+VIX_Lag_1,float64,0
+VIX_Lag_2,float64,0
+VIX_Lag_5,float64,0
+VIX_Change_1D,float64,0
+VIX_Change_5D,float64,0
+VIX_Change_20D,float64,0
+VIX_MA20_Ratio,float64,0
+SPY_Realized_Vol_20D,float64,0
+SPY_Realized_Vol_60D,float64,0
+QQQ_Momentum_20D,float64,0
+IWM_Momentum_20D,float64,0
+TLT_Momentum_20D,float64,0
+GLD_Momentum_20D,float64,0
+USO_Momentum_20D,float64,0
+EFA_Momentum_20D,float64,0
+EEM_Momentum_20D,float64,0
+SPY_Volatility_20D,float64,0
+QQQ_Volatility_20D,float64,0
+IWM_Volatility_20D,float64,0
+TLT_Volatility_20D,float64,0
+GLD_Volatility_20D,float64,0
+USO_Volatility_20D,float64,0
+EFA_Volatility_20D,float64,0
+EEM_Volatility_20D,float64,0
+Market_Regime_Code,float64,0
+Regime_Bear / High Vol,float64,0
+Regime_Bear / Low Vol,float64,0
+Regime_Bull / High Vol,float64,0
+Regime_Bull / Low Vol,float64,0
+Bull_Market,float64,0
+VIX_Regime_High Vol,float64,0
+VIX_Regime_Low Vol,float64,0
+VIX_Regime_Normal Vol,float64,0
+Day_of_Week,int32,0
+Month,int32,0
+Quarter,int32,0
+Day_of_Week_Sin,float64,0
+Day_of_Week_Cos,float64,0
+Month_Sin,float64,0
+Month_Cos,float64,0
+Number_Positive_Assets,int64,0
+Percentage_Positive_Assets,float64,0
+Average_Asset_Return_Lag1,float64,0
+Cross_Asset_Return_Dispersion,float64,0

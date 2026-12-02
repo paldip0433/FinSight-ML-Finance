@@ -1,0 +1,4 @@
+VIX_Regime,Observations,Average_VIX,Strategy_Total_Return,Strategy_Annualized_Return,Strategy_Volatility,Strategy_Sharpe,Strategy_Max_Drawdown
+Low VIX,195,14.438051,0.146112,0.192722,0.056649,3.402074,-0.021725
+Medium VIX,194,17.088711,0.046554,0.060889,0.075046,0.811355,-0.049179
+High VIX,195,22.689846,-0.155597,-0.196327,0.072353,-2.713455,-0.155597

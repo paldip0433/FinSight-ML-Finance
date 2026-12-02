@@ -1,0 +1,4 @@
+Experiment,Projection_Dim,Attention_Heads,Encoder_Blocks,FeedForward_Dim,Dropout,Parameters,Best_Val_Loss,Best_Val_MAE,Best_Epoch,Epochs_Trained
+baseline,64,4,2,128,0.2,71937,1.2911758422851562,0.8702424764633179,19,29
+small,32,2,1,64,0.2,11073,1.251861333847046,0.8408682942390442,15,25
+regularized,64,4,2,128,0.35,71937,1.2366174459457397,0.8360840082168579,6,16

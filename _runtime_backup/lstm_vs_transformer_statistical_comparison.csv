@@ -1,0 +1,2 @@
+Comparison,Mean_MAE_Difference,Std_MAE_Difference,Paired_t_Statistic,Paired_t_pvalue,Wilcoxon_Statistic,Wilcoxon_pvalue,Cohens_d,Bootstrap_CI_Lower,Bootstrap_CI_Upper
+LSTM vs Transformer,5.281795422720302e-05,0.0010544702915054667,1.2104689421782522,0.2265895151336354,80289.0,0.209347580740871,0.050089561225850045,-3.315240685429945e-05,0.0001396810815263367

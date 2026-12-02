@@ -1,0 +1,7 @@
+Category,Model,MAE,RMSE,R2,Correlation,Directional_Accuracy,Sharpe_Ratio,Total_Return
+Predictive Model,Zero Return,0.0067863512565961,0.0102042193526201,-0.003473310077855,,,,
+Predictive Model,Final Stacked LSTM,0.0067612914694697,0.0101928572260777,-0.0012398725843059,0.0321008923336628,0.5513698630136986,,
+Predictive Model,Final Transformer,0.0067084735152425,0.0101744870627146,0.0023658613529681,0.0646624875677359,0.5702054794520548,,
+Trading Strategy,Buy_Hold,,,,,,0.915922,0.377593
+Trading Strategy,Transformer_Long_Only,,,,,,0.862342,0.124413
+Trading Strategy,Transformer_Long_Short,,,,,,-0.854984,-0.292287

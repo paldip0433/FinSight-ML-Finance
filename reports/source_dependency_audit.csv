@@ -1,0 +1,59 @@
+section,cell_index,name,type,start_line,end_line,lines,global_dependencies,dependency_count
+01_data_eda,0,find_column,function,97,116,20,,0
+01_data_eda,3,classify_vix,function,235,251,17,"np, pd, vix_q25, vix_q75",4
+01_data_eda,3,classify_market_regime,function,280,319,40,"np, pd, vix_q75",3
+02_classical_ml,21,calculate_regression_metrics,function,5,49,45,"mean_absolute_error, mean_squared_error, np, r2_score",4
+02_classical_ml,43,calculate_classification_metrics,function,5,89,85,"accuracy_score, average_precision_score, brier_score_loss, f1_score, log_loss, precision_score, recall_score, roc_auc_score",8
+03_volatility_risk,342,calculate_qlike,function,11,38,28,np,1
+03_volatility_risk,353,classify_vix_regime,function,25,37,13,"vix_high_threshold, vix_low_threshold",2
+03_volatility_risk,367,student_t_quantile,function,8,37,30,"np, t",2
+03_volatility_risk,369,student_t_expected_shortfall_quantile,function,5,57,53,"np, t",2
+04_lstm,410,create_lstm_sequences,function,5,41,37,np,1
+04_lstm,447,build_lstm_model,function,5,185,181,"Adam, Dense, Dropout, Input, LSTM, N_FEATURES, N_TIMESTEPS, Sequential",8
+04_lstm,449,train_lstm_experiment,function,5,105,101,"EarlyStopping, LSTM_EXPERIMENT_BATCH_SIZE, LSTM_EXPERIMENT_EPOCHS, LSTM_EXPERIMENT_PATIENCE, ReduceLROnPlateau, X_train_seq, X_validation_seq, build_lstm_model, np, y_train_seq, y_validation_seq",11
+04_lstm,461,prepare_lstm_sequence_data,function,5,205,201,"LSTM_TARGET, StandardScaler, create_lstm_sequences, lstm_test, lstm_train, lstm_validation",6
+04_lstm,462,build_stacked_lstm,function,5,62,58,"Adam, Dense, Dropout, Input, LSTM, Sequential",6
+04_lstm,463,run_lstm_experiment,function,5,279,275,"EXPERIMENT_BATCH_SIZE, EXPERIMENT_EPOCHS, EXPERIMENT_PATIENCE, EarlyStopping, ReduceLROnPlateau, build_stacked_lstm, mean_absolute_error, mean_squared_error, np, prepare_lstm_sequence_data, r2_score",11
+05_transformer,524,create_transformer_sequences,function,5,40,36,np,1
+05_transformer,535,create_sequences_from_positions,function,5,78,74,"np, pd",2
+05_transformer,543,PositionalEncoding,class,5,109,105,"np, tf",2
+05_transformer,544,TransformerEncoderBlock,class,5,170,166,"Dense, Dropout, LayerNormalization, MultiHeadAttention, tf",5
+05_transformer,545,build_transformer_model,function,17,189,173,"Adam, Dense, Dropout, GlobalAveragePooling1D, Input, Model, PositionalEncoding, TransformerEncoderBlock",8
+05_transformer,573,classify_vix_regime,function,52,64,13,"vix_high_threshold, vix_low_threshold",2
+05_transformer,581,build_transformer_experiment,function,5,169,165,"Adam, Add, Dense, Dropout, GlobalAveragePooling1D, Input, LayerNormalization, Model, MultiHeadAttention",9
+06_statistical_comparison,617,find_column,function,49,56,8,,0
+07_trading_evaluation,618,annualized_return,function,233,250,18,np,1
+07_trading_evaluation,618,annualized_volatility,function,253,261,9,np,1
+07_trading_evaluation,618,sharpe_ratio,function,264,279,16,"annualized_return, annualized_volatility, np",3
+07_trading_evaluation,618,maximum_drawdown,function,282,296,15,,0
+07_trading_evaluation,618,total_return,function,299,306,8,np,1
+07_trading_evaluation,618,win_rate,function,309,318,10,np,1
+07_trading_evaluation,619,calculate_metrics,function,52,116,65,"np, pd",2
+07_trading_evaluation,620,regime_metrics,function,170,273,104,"np, pd",2
+07_trading_evaluation,621,calculate_strategy_metrics,function,25,124,100,"np, pd",2
+07_trading_evaluation,623,bootstrap_mean_difference,function,326,384,59,np,1
+07_trading_evaluation,623,cohens_d_paired,function,441,455,15,np,1
+08_derivative_pricing,627,black_scholes_price,function,270,351,82,"norm, np",2
+08_derivative_pricing,628,black_scholes_greeks,function,13,123,111,"norm, np",2
+08_derivative_pricing,631,black_scholes_call,function,30,39,10,"norm, np",2
+08_derivative_pricing,631,black_scholes_put,function,42,51,10,"norm, np",2
+08_derivative_pricing,632,monte_carlo_option_price,function,33,63,31,np,1
+09_portfolio_rl,634,portfolio_performance,function,173,193,21,np,1
+09_portfolio_rl,635,portfolio_return,function,34,35,2,"mu, np",2
+09_portfolio_rl,635,portfolio_volatility,function,38,44,7,"cov_matrix, np",2
+09_portfolio_rl,635,portfolio_sharpe,function,47,55,9,"portfolio_return, portfolio_volatility, risk_free_rate",3
+09_portfolio_rl,637,portfolio_return,function,93,94,2,np,1
+09_portfolio_rl,637,portfolio_volatility,function,97,98,2,np,1
+09_portfolio_rl,637,portfolio_sharpe,function,101,107,7,"RF, portfolio_return, portfolio_volatility",3
+09_portfolio_rl,637,calculate_max_drawdown,function,206,214,9,,0
+09_portfolio_rl,637,calculate_metrics,function,217,245,29,"RF, TRADING_DAYS, calculate_max_drawdown, np",4
+09_portfolio_rl,638,wf_portfolio_return,function,70,78,9,np,1
+09_portfolio_rl,638,wf_portfolio_volatility,function,81,96,16,np,1
+09_portfolio_rl,638,wf_sharpe,function,99,122,24,"RF, wf_portfolio_return, wf_portfolio_volatility",3
+09_portfolio_rl,638,optimize_max_sharpe,function,129,210,82,"RF, TRADING_DAYS, assets, minimize, np, wf_sharpe",6
+09_portfolio_rl,638,optimize_min_vol,function,217,290,74,"TRADING_DAYS, assets, minimize, np, wf_portfolio_volatility",5
+09_portfolio_rl,639,performance_metrics,function,380,481,102,"RF, TRADING_DAYS, np, pd",4
+09_portfolio_rl,643,PPOPortfolioEnv,class,157,934,778,"RL_ASSETS, gym, np, pd, spaces",5
+09_portfolio_rl,645,make_training_env,function,51,68,18,"PPOPortfolioEnv, PPO_LOOKBACK, PPO_TRANSACTION_COST, train_observation_returns, train_raw_returns, train_returns",6
+09_portfolio_rl,646,calculate_rl_performance,function,125,250,126,np,1
+09_portfolio_rl,648,simulate_rebalanced_strategy,function,15,176,162,"RL_ASSETS, np, pd",3

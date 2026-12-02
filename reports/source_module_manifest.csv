@@ -1,0 +1,9 @@
+module,functions,classes,lines,size_KB,syntax_status
+data_processing.py,1,0,24,0.42,PASS
+metrics.py,2,0,141,2.0,PASS
+volatility.py,3,0,125,1.88,PASS
+lstm.py,2,0,108,1.46,PASS
+transformer.py,4,2,746,11.93,PASS
+trading.py,11,0,457,6.26,PASS
+derivative_pricing.py,5,0,264,4.04,PASS
+portfolio.py,7,0,211,3.57,PASS

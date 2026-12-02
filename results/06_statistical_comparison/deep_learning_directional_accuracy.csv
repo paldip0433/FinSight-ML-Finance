@@ -1,0 +1,4 @@
+Model,Directional_Accuracy
+Random Benchmark,0.5
+Final Stacked LSTM,0.5513698630136986
+Final Transformer,0.5702054794520548

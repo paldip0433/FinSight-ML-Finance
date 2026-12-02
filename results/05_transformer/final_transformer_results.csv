@@ -1,0 +1,2 @@
+Model,Architecture,Sequence_Length,Features,Parameters,Best_Validation_Loss,Best_Validation_MAE,Best_Epoch,Test_MAE,Test_RMSE,Test_R2,Test_Correlation,Directional_Accuracy,Prediction_Std_Ratio,MAE_Improvement_Pct,RMSE_Improvement_Pct
+Final Transformer,Transformer Encoder,60,44,71937,1.2366174459457397,0.8360840082168579,6,0.0067084734328091145,0.010174487004417629,0.0023658275604248047,0.0646624898398173,0.5702054794520548,0.06622326,1.1475698591265742,0.29137588217501076

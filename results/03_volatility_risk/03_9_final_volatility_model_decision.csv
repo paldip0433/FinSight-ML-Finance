@@ -1,0 +1,6 @@
+Decision_Type,Selected_Model,Reason
+Best In-Sample Fit,"Student-t EGARCH(1,1)",Lowest AIC
+Best Out-of-Sample QLIKE,"Student-t GJR-GARCH(1,1)",Lowest out-of-sample QLIKE
+Best Out-of-Sample MSE,"Student-t EGARCH(1,1)",Lowest out-of-sample MSE
+Best Out-of-Sample MAE,"Student-t GARCH(1,1)",Lowest out-of-sample MAE
+Primary Asymmetric Model,"Student-t EGARCH(1,1)",Significant negative EGARCH gamma

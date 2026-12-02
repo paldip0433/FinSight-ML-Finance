@@ -1,0 +1,160 @@
+cell_index,section,statement
+0,01_data_eda,import numpy as np
+0,01_data_eda,import pandas as pd
+0,01_data_eda,import matplotlib.pyplot as plt
+0,01_data_eda,from pathlib import Path
+1,01_data_eda,from scipy import stats
+1,01_data_eda,from statsmodels.tsa.stattools import acf
+5,02_classical_ml,import numpy as np
+5,02_classical_ml,import pandas as pd
+5,02_classical_ml,import matplotlib.pyplot as plt
+5,02_classical_ml,"from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score, accuracy_score, precision_score, recall_score, f1_score, roc_auc_score, confusion_matrix, classification_report"
+16,02_classical_ml,from sklearn.linear_model import LinearRegression
+16,02_classical_ml,from sklearn.preprocessing import StandardScaler
+16,02_classical_ml,from scipy import stats
+16,02_classical_ml,from statsmodels.tsa.stattools import acf
+37,02_classical_ml,from sklearn.linear_model import LogisticRegression
+37,02_classical_ml,"from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, roc_auc_score, confusion_matrix, classification_report, roc_curve, precision_recall_curve, average_precision_score, log_loss, brier_score_loss"
+37,02_classical_ml,from sklearn.calibration import calibration_curve
+59,02_classical_ml,from sklearn.ensemble import RandomForestRegressor
+59,02_classical_ml,from sklearn.ensemble import RandomForestClassifier
+59,02_classical_ml,"from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score, accuracy_score, precision_score, recall_score, f1_score, roc_auc_score, confusion_matrix, classification_report, roc_curve, precision_recall_curve, average_precision_score"
+84,02_classical_ml,from xgboost import XGBRegressor
+84,02_classical_ml,"from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score"
+108,02_classical_ml,from xgboost import XGBClassifier
+108,02_classical_ml,"from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, roc_auc_score, average_precision_score, log_loss, brier_score_loss, confusion_matrix, classification_report, roc_curve, precision_recall_curve"
+132,02_classical_ml,from sklearn.model_selection import ParameterGrid
+132,02_classical_ml,from sklearn.linear_model import LogisticRegression
+132,02_classical_ml,from sklearn.ensemble import RandomForestRegressor
+132,02_classical_ml,from sklearn.ensemble import RandomForestClassifier
+132,02_classical_ml,from xgboost import XGBRegressor
+132,02_classical_ml,from xgboost import XGBClassifier
+155,02_classical_ml,from sklearn.model_selection import TimeSeriesSplit
+155,02_classical_ml,from sklearn.base import clone
+155,02_classical_ml,from sklearn.linear_model import LinearRegression
+155,02_classical_ml,from sklearn.linear_model import LogisticRegression
+155,02_classical_ml,from sklearn.ensemble import RandomForestRegressor
+155,02_classical_ml,from sklearn.ensemble import RandomForestClassifier
+155,02_classical_ml,from xgboost import XGBRegressor
+155,02_classical_ml,from xgboost import XGBClassifier
+184,02_classical_ml,from sklearn.inspection import permutation_importance
+206,02_classical_ml,import shap
+223,02_classical_ml,"from sklearn.metrics import confusion_matrix, ConfusionMatrixDisplay, roc_curve, auc"
+223,02_classical_ml,from sklearn.calibration import calibration_curve
+229,02_classical_ml,from statsmodels.graphics.tsaplots import plot_acf
+249,03_volatility_risk,import numpy as np
+249,03_volatility_risk,import pandas as pd
+249,03_volatility_risk,import matplotlib.pyplot as plt
+249,03_volatility_risk,from scipy import stats
+249,03_volatility_risk,from statsmodels.tsa.stattools import adfuller
+249,03_volatility_risk,from statsmodels.graphics.tsaplots import plot_acf
+271,03_volatility_risk,"from statsmodels.stats.diagnostic import het_arch, acorr_ljungbox"
+271,03_volatility_risk,from statsmodels.graphics.tsaplots import plot_pacf
+303,03_volatility_risk,from arch import arch_model
+303,03_volatility_risk,"from statsmodels.stats.diagnostic import het_arch, acorr_ljungbox"
+319,03_volatility_risk,from arch import arch_model
+319,03_volatility_risk,"from statsmodels.stats.diagnostic import het_arch, acorr_ljungbox"
+342,03_volatility_risk,"from sklearn.metrics import mean_absolute_error, mean_squared_error"
+367,03_volatility_risk,from scipy.stats import t
+408,04_lstm,from sklearn.preprocessing import StandardScaler
+415,04_lstm,import tensorflow as tf
+415,04_lstm,from tensorflow.keras.models import Sequential
+415,04_lstm,"from tensorflow.keras.layers import Input, LSTM, Dense, Dropout"
+415,04_lstm,"from tensorflow.keras.callbacks import EarlyStopping, ReduceLROnPlateau"
+415,04_lstm,from tensorflow.keras.optimizers import Adam
+425,04_lstm,"from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score"
+442,04_lstm,from statsmodels.graphics.tsaplots import plot_acf
+443,04_lstm,"from scipy.stats import skew, kurtosis"
+504,04_lstm,import os
+504,04_lstm,import random
+519,05_transformer,import os
+519,05_transformer,import random
+519,05_transformer,import numpy as np
+519,05_transformer,import pandas as pd
+519,05_transformer,import tensorflow as tf
+519,05_transformer,from sklearn.preprocessing import StandardScaler
+541,05_transformer,"from tensorflow.keras.layers import Dense, Dropout, LayerNormalization, MultiHeadAttention, GlobalAveragePooling1D, Add"
+545,05_transformer,from tensorflow.keras.models import Model
+545,05_transformer,"from tensorflow.keras.layers import Dense, Dropout, LayerNormalization, MultiHeadAttention, GlobalAveragePooling1D, Add, Input"
+557,05_transformer,import matplotlib.pyplot as plt
+560,05_transformer,"from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score"
+615,06_statistical_comparison,from scipy import stats
+617,06_statistical_comparison,import matplotlib.pyplot as plt
+617,06_statistical_comparison,import numpy as np
+617,06_statistical_comparison,import pandas as pd
+618,07_trading_evaluation,import numpy as np
+618,07_trading_evaluation,import pandas as pd
+618,07_trading_evaluation,import matplotlib.pyplot as plt
+619,07_trading_evaluation,import numpy as np
+619,07_trading_evaluation,import pandas as pd
+619,07_trading_evaluation,import matplotlib.pyplot as plt
+621,07_trading_evaluation,import numpy as np
+621,07_trading_evaluation,import pandas as pd
+621,07_trading_evaluation,import matplotlib.pyplot as plt
+622,07_trading_evaluation,import os
+622,07_trading_evaluation,import numpy as np
+622,07_trading_evaluation,import pandas as pd
+622,07_trading_evaluation,import matplotlib.pyplot as plt
+623,07_trading_evaluation,import numpy as np
+623,07_trading_evaluation,import pandas as pd
+623,07_trading_evaluation,import matplotlib.pyplot as plt
+623,07_trading_evaluation,from scipy import stats
+624,07_trading_evaluation,import os
+624,07_trading_evaluation,import glob
+624,07_trading_evaluation,import numpy as np
+624,07_trading_evaluation,import pandas as pd
+624,07_trading_evaluation,import matplotlib.pyplot as plt
+625,07_trading_evaluation,import pandas as pd
+625,07_trading_evaluation,import numpy as np
+625,07_trading_evaluation,import os
+626,07_trading_evaluation,import pandas as pd
+626,07_trading_evaluation,import numpy as np
+626,07_trading_evaluation,import os
+627,08_derivative_pricing,import numpy as np
+627,08_derivative_pricing,import pandas as pd
+627,08_derivative_pricing,import matplotlib.pyplot as plt
+627,08_derivative_pricing,from scipy.stats import norm
+630,08_derivative_pricing,import numpy as np
+630,08_derivative_pricing,import pandas as pd
+630,08_derivative_pricing,import matplotlib.pyplot as plt
+630,08_derivative_pricing,from scipy.stats import norm
+631,08_derivative_pricing,import numpy as np
+631,08_derivative_pricing,import pandas as pd
+631,08_derivative_pricing,import matplotlib.pyplot as plt
+631,08_derivative_pricing,from scipy.stats import norm
+632,08_derivative_pricing,import numpy as np
+632,08_derivative_pricing,import pandas as pd
+632,08_derivative_pricing,import matplotlib.pyplot as plt
+633,08_derivative_pricing,import numpy as np
+633,08_derivative_pricing,import pandas as pd
+633,08_derivative_pricing,import os
+634,09_portfolio_rl,import numpy as np
+634,09_portfolio_rl,import pandas as pd
+634,09_portfolio_rl,import matplotlib.pyplot as plt
+635,09_portfolio_rl,import numpy as np
+635,09_portfolio_rl,import pandas as pd
+635,09_portfolio_rl,from scipy.optimize import minimize
+636,09_portfolio_rl,import numpy as np
+636,09_portfolio_rl,import pandas as pd
+636,09_portfolio_rl,import matplotlib.pyplot as plt
+637,09_portfolio_rl,import numpy as np
+637,09_portfolio_rl,import pandas as pd
+637,09_portfolio_rl,import matplotlib.pyplot as plt
+637,09_portfolio_rl,from scipy.optimize import minimize
+638,09_portfolio_rl,import numpy as np
+638,09_portfolio_rl,import pandas as pd
+638,09_portfolio_rl,import matplotlib.pyplot as plt
+638,09_portfolio_rl,from scipy.optimize import minimize
+639,09_portfolio_rl,import numpy as np
+639,09_portfolio_rl,import pandas as pd
+639,09_portfolio_rl,import matplotlib.pyplot as plt
+640,09_portfolio_rl,import numpy as np
+640,09_portfolio_rl,import pandas as pd
+640,09_portfolio_rl,import matplotlib.pyplot as plt
+641,09_portfolio_rl,import numpy as np
+641,09_portfolio_rl,import pandas as pd
+641,09_portfolio_rl,import matplotlib.pyplot as plt
+642,09_portfolio_rl,import sys
+643,09_portfolio_rl,import numpy as np
+643,09_portfolio_rl,import pandas as pd
+643,09_portfolio_rl,import matplotlib.pyplot as plt

@@ -1,0 +1,5 @@
+Regime,Number_of_Episodes,Average_Duration,Median_Duration,Maximum_Duration,Minimum_Duration
+Bear / High Vol,42,11.738095238095237,5.0,76,1
+Bear / Low Vol,36,3.0833333333333335,2.0,18,1
+Bull / High Vol,94,4.425531914893617,2.0,130,1
+Bull / Low Vol,94,31.372340425531913,9.0,312,1

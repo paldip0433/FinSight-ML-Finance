@@ -1,0 +1,32 @@
+cell_index,line_number,source
+406,17,"""DGS3MO"","
+460,36,"""DGS3MO"""
+627,91,# 3. IDENTIFY RISK-FREE RATE
+627,96,"""Risk_Free_Rate"","
+627,97,"""RiskFreeRate"","
+627,99,"""DGS3MO"","
+627,118,"f""Using risk-free rate column: {rf_col}"""
+627,124,"""\nNo explicit risk-free-rate column detected."""
+627,128,"""A configurable annual risk-free rate will be used."""
+627,176,# Annual risk-free rate
+627,230,"f""Risk-free rate (r):    {r:.4%}"""
+627,437,"""Risk_Free_Rate"": [r],"
+627,477,• risk-free rate
+628,164,"""Risk_Free_Rate"": [r],"
+629,29,"print(f""Risk-free rate:   {r:.4%}"")"
+630,23,"print(f""Risk-free rate (r):    {r:.4%}"")"
+631,23,"print(f""Risk-free rate (r):    {r:.4%}"")"
+632,22,"print(f""Risk-free rate (r):    {r:.4%}"")"
+633,24,"print(f""Risk-free rate (r):    {r:.4%}"")"
+635,23,risk_free_rate = 0.05
+635,28,"print(""\nRisk-free rate:"", f""{risk_free_rate:.2%}"")"
+635,54,portfolio_return(weights) - risk_free_rate
+635,145,(minvol_return - risk_free_rate)
+638,28,"print(f""Risk-free rate  : {RF:.2%}"")"
+643,74,PPO_RISK_FREE_RATE = 0.05
+643,77,(1 + PPO_RISK_FREE_RATE)
+646,127,risk_free_rate=0.05
+646,198,- risk_free_rate
+646,260,PPO_RISK_FREE_RATE
+647,321,PPO_RISK_FREE_RATE
+648,324,PPO_RISK_FREE_RATE

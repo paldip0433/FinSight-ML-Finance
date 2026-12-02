@@ -1,0 +1,3 @@
+Task,Selected_Model,Primary_CV_Metric,CV_Mean,CV_Std
+Regression,Random Forest,RMSE,0.009760527329534951,0.004034395835097111
+Classification,Logistic Regression,ROC-AUC,0.5147764793134394,0.028466398518516255

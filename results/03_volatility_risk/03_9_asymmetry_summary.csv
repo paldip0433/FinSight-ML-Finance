@@ -1,0 +1,3 @@
+Model,Gamma,Gamma_P_Value,Asymmetry_Significant
+"Student-t EGARCH(1,1)",-0.19532957259877204,2.3099444288782135e-39,True
+"Student-t GJR-GARCH(1,1)",0.2768006680534181,3.818824401157975e-17,True

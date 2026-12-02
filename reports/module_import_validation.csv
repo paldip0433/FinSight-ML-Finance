@@ -1,0 +1,9 @@
+module,status,details
+data_processing,PASS,find_column
+metrics,PASS,"calculate_classification_metrics, calculate_regression_metrics"
+volatility,PASS,"calculate_qlike, student_t_expected_shortfall_quantile, student_t_quantile"
+lstm,PASS,"build_stacked_lstm, create_lstm_sequences"
+transformer,PASS,"PositionalEncoding, TransformerEncoderBlock, build_transformer_experiment, build_transformer_model, create_sequences_from_positions, create_transformer_sequences"
+trading,PASS,"annualized_return, annualized_volatility, bootstrap_mean_difference, calculate_metrics, calculate_strategy_metrics, cohens_d_paired, maximum_drawdown, regime_metrics, sharpe_ratio, total_return, win_rate"
+derivative_pricing,PASS,"black_scholes_call, black_scholes_greeks, black_scholes_price, black_scholes_put, monte_carlo_option_price"
+portfolio,PASS,"calculate_max_drawdown, calculate_rl_performance, portfolio_performance, portfolio_return, portfolio_volatility, wf_portfolio_return, wf_portfolio_volatility"

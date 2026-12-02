@@ -1,0 +1,10 @@
+original_filename,standardized_filename,rows,columns,start_date,end_date,size_MB,sha256
+uso_us_d (1) (1).csv,uso_us_d.csv,4168,6,2010-01-02,2026-12-06,0.1788,e284c098c725270e7eada2db12a44f33924fcfc8a8026592449eb25d923f0cda
+tlt_us_d (1) (1).csv,tlt_us_d.csv,4168,6,2010-01-02,2026-12-06,0.2071,b960bbadffbf81a5b3ea0d4ed3cb3a65a44b4adee2cf05cfe767ba82aebb9980
+spy_us_d (1) (1) (1).csv,spy_us_d.csv,4168,6,2010-01-02,2026-12-06,0.2097,362bed333fa73ec4a9418c4cff3367c8e0f587849bdea18b68de52cb36af2e9e
+qqq_us_d (1) (1) (1).csv,qqq_us_d.csv,4169,6,2010-01-02,2026-12-06,0.208,3779abcf89609c79b4e1a118c83fcfaadfde661d176ff1173e700c20e3def7aa
+iwm_us_d (1) (1).csv,iwm_us_d.csv,4168,6,2010-01-02,2026-12-06,0.2143,ee4008d36bcf2296666d92ae46168076ec2b7671eed2b873a2d05bc71f6c04bb
+gld_us_d (1) (1).csv,gld_us_d.csv,4168,6,2010-01-02,2026-12-06,0.1914,b2b3aca1db1d7fb4b9753b72c13398a9b78ba49b55b47a9cdf098cfc09c35ad9
+efa_us_d (1) (1).csv,efa_us_d.csv,4168,6,2010-01-02,2026-12-06,0.2107,6eeb68eb0891ddc9e30131a17e2498671bc5a2a43ac7f69e771081d6937496e0
+eem_us_d (1) (1).csv,eem_us_d.csv,4168,6,2010-01-02,2026-12-06,0.2068,69dea18169cb86e5d0aacff2027c8f1bd66cbfcf4f061a27aa87b86fa4d45042
+VIX_History (1).csv,VIX_History.csv,9246,5,1990-01-02,2026-08-07,0.3131,bfffd4e74d3f20c29211b7e637eeee077a1db2ab0a204d320e09f2f4f7c55a26

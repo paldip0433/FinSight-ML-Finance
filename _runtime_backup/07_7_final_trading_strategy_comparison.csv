@@ -1,0 +1,4 @@
+Strategy,Threshold,Transaction_Cost,Total_Return,Annualized_Return,Annualized_Volatility,Sharpe_Ratio,Maximum_Drawdown,Win_Rate,Trades
+Buy_Hold,,,0.377593,0.148237,0.161845,0.915922,-0.19209,0.570205,
+Transformer_Long_Only,0.0005,0.0,0.124413,0.051901,0.060186,0.862342,-0.074618,0.138699,6.0
+Transformer_Long_Short,0.0005,0.0,-0.292287,-0.138585,0.162091,-0.854984,-0.336078,0.472603,11.0

@@ -1,0 +1,6 @@
+Component,Selection,Primary_Metric,Value
+Predictive Model,Final Transformer,MAE,0.0067084735152425
+Zero-Return Benchmark,Benchmark only,MAE,0.0067863512565961
+Best Trading Strategy,Transformer_Long_Only,Sharpe Ratio,0.862342
+Buy & Hold,Reference strategy,Sharpe Ratio,0.915922
+VIX Robustness,Regime dependent,VIX regime,Low VIX strongest

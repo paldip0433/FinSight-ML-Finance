@@ -1,0 +1,4 @@
+original_cell,original,replacement,occurrences
+0,'/content/data',str(RUN_ROOT / 'data'),1
+0,'/content/figures',str(RUN_ROOT / 'figures'),1
+0,'/content/master_market_dataset_common_etf_dates.csv',str(MASTER_DATA_PATH),1

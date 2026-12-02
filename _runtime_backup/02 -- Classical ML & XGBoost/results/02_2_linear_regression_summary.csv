@@ -1,0 +1,2 @@
+Model,Test_MAE,Test_RMSE,Test_R2,Actual_Predicted_Correlation,Residual_Skewness,Residual_Excess_Kurtosis,Residual_JB_p_value
+Linear Regression,0.006996336153288672,0.010459774155404323,-0.05682796826006076,0.07429627968817004,0.301724072036792,16.87059629295551,0.0

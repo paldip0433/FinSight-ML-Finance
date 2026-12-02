@@ -1,0 +1,14 @@
+dataset,rows,date_format,candidate_formats,start_date,end_date,invalid_dates,duplicate_dates,weekend_dates,ascending,descending,future_dates,missing_values
+VIX_History.csv,9246,%m/%d/%Y,%m/%d/%Y,1990-01-15,2026-07-31,3653,0,0,True,False,0,0
+eem_us_d.csv,4168,%d-%m-%Y,%d-%m-%Y,2010-01-04,2026-07-31,0,0,0,True,False,0,0
+efa_us_d.csv,4168,%d-%m-%Y,%d-%m-%Y,2010-01-04,2026-07-31,0,0,0,True,False,0,0
+gld_us_d.csv,4168,%d-%m-%Y,%d-%m-%Y,2010-01-04,2026-07-31,0,0,0,True,False,0,0
+iwm_us_d.csv,4168,%d-%m-%Y,%d-%m-%Y,2010-01-04,2026-07-31,0,0,0,True,False,0,0
+qqq_us_d.csv,4169,%d-%m-%Y,%d-%m-%Y,2010-01-04,2026-07-31,0,0,0,True,False,0,0
+spy_us_d.csv,4168,%d-%m-%Y,%d-%m-%Y,2010-01-04,2026-07-31,0,0,0,True,False,0,0
+tlt_us_d.csv,4168,%d-%m-%Y,%d-%m-%Y,2010-01-04,2026-07-31,0,0,0,True,False,0,0
+uso_us_d.csv,4168,%d-%m-%Y,%d-%m-%Y,2010-01-04,2026-07-31,0,0,0,True,False,0,0
+clean_asset_prices.csv,4168,%Y-%m-%d,%Y-%m-%d,2010-01-04,2026-07-31,0,0,0,True,False,0,0
+log_returns.csv,4168,%Y-%m-%d,%Y-%m-%d,2010-01-04,2026-07-31,0,0,0,True,False,0,8
+master_market_dataset_common_etf_dates.csv,4168,%Y-%m-%d,%Y-%m-%d,2010-01-04,2026-07-31,0,0,0,True,False,0,30
+simple_returns.csv,4168,%Y-%m-%d,%Y-%m-%d,2010-01-04,2026-07-31,0,0,0,True,False,0,8
