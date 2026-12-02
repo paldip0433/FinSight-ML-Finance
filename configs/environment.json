@@ -1,0 +1,26 @@
+{
+    "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "tensorflow_version": "2.21.0",
+    "gpu_devices": [
+        "/physical_device:GPU:0"
+    ],
+    "package_versions": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "matplotlib": "3.10.0",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.6.1",
+        "xgboost": "3.4.1",
+        "statsmodels": "0.15.0",
+        "arch": "9.0.0",
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "shap": "0.54.1",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2",
+        "torch": "2.14.1+cu130",
+        "joblib": "1.6.0",
+        "h5py": "3.14.0"
+    }
+}

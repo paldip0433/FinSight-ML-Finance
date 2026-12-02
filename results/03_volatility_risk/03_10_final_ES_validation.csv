@@ -1,0 +1,3 @@
+Confidence_Level,Observed_Average_Tail_Loss,Model_Expected_Shortfall,Tail_Observations
+95%,1.8976838976282844,1.6171143152641787,47
+99%,2.7313969083685676,2.250458185260883,15

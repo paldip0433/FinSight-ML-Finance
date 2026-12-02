@@ -1,0 +1,26 @@
+{
+    "project": "FinSight-ML-Finance",
+    "random_seed": 42,
+    "trading_days_per_year": 252,
+    "asset_universe": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "TLT",
+        "GLD",
+        "USO",
+        "EFA",
+        "EEM"
+    ],
+    "sections": {
+        "01": "data_eda",
+        "02": "classical_ml",
+        "03": "volatility_risk",
+        "04": "lstm",
+        "05": "transformer",
+        "06": "statistical_comparison",
+        "07": "trading_evaluation",
+        "08": "derivative_pricing",
+        "09": "portfolio_rl"
+    }
+}
