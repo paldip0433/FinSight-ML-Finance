@@ -443,7 +443,7 @@ $$
 \widehat{C}
 $$
 $$
-e^{-rT}\frac{1}{N}
+= e^{-rT}\frac{1}{N}
 \sum_{i=1}^{N}
 \max(S_T^{(i)}-K,0).
 $$
